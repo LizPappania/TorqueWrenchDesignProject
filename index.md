@@ -11,5 +11,7 @@
 [ANSYS](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/MAE3270TorqueWrenchAnsys.wbpz)
 
 #Assignment Questions:
+
 [5.1 Baseline Design](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/5.1%20Baseline%20Design.pdf)
+
 [5.2 Your Design](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/5.2%20Your%20Design.pdf)
