@@ -1,6 +1,6 @@
-Torque Wrench Design Project:
+#Torque Wrench Design Project:
 
-[Assignment Link] (https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/LastHW_F26.pdf)
+[Assignment Link](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/LastHW_F26.pdf)
 
 [MATLAB](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/MAE3270TorqueWrenchMATLAB.m)
 [MATLAB.pdf](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/MAE3270TorqueWrenchMATLAB.pdf)
@@ -10,6 +10,6 @@ Torque Wrench Design Project:
 
 [ANSYS](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/MAE3270TorqueWrenchAnsys.wbpz)
 
-Assignment Questions:
-[5.1](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/5.1%20Baseline%20Design.pdf)
-[5.2](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/5.2%20Your%20Design.pdf)
+#Assignment Questions:
+[5.1 Baseline Design](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/5.1%20Baseline%20Design.pdf)
+[5.2 Your Design](https://github.com/LizPappania/TorqueWrenchDesignProject/blob/main/5.2%20Your%20Design.pdf)
